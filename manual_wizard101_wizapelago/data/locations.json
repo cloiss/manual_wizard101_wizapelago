@@ -185,19 +185,6 @@
             "sort-key": "002 MAIN: To Ravenwood!"
         },
         {
-            "name": "Abby: City Tour",
-            "category": [
-                "102 The Commons",
-                "Quest"
-            ],
-            "region": "PostOneStreet",
-            "module": "#GolemCourt#",
-            "requires": "|Area-Golem Court| and |Area-Shopping District|",
-            "xp": 20,
-            "log_msg": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/AbbyKDoodle_001_20.mp3",
-            "sort-key": "003 Abby: City Tour"
-        },
-        {
             "name": "Merle: Diego the Duelmaster",
             "category": [
                 "102 The Commons",
@@ -207,7 +194,7 @@
             "requires": "{wizReach(To Muldoon)}",
             "xp": 15,
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/DiegoTheDuelmaster_QST_01.mp3",
-            "sort-key": "004 Merle: Diego the Duelmaster"
+            "sort-key": "003 Merle: Diego the Duelmaster"
         },
         {
             "name": "Merle: Pet Sounds",
@@ -218,7 +205,7 @@
             "region": "PetPavilion",
             "xp": 25,
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/MiloBarker_002_01.mp3",
-            "sort-key": "005 Merle: Pet Sounds"
+            "sort-key": "004 Merle: Pet Sounds"
         },
         {
             "name": "Penny: Hey, Penny (Commons)",
@@ -229,7 +216,7 @@
             "region": "Muldoon",
             "xp": 5,
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/PennyDreadful_002_19.mp3",
-            "sort-key": "006 Penny: Hey, Penny (Commons)"
+            "sort-key": "005 Penny: Hey, Penny (Commons)"
         },
         {
             "name": "Penny: Dreadful Assignment (Defeats)",
@@ -243,7 +230,7 @@
             "xp": 35,
             "_comment": "Note that Haunted Cave is behind the FULL triton module",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/PennyDreadful_002_27.mp3",
-            "sort-key": "007 Penny: Dreadful Assignment (Defeats)"
+            "sort-key": "006 Penny: Dreadful Assignment (Defeats)"
         },
         {
             "name": "Penny: Penny For Your Thoughts (Dark Cave)",
@@ -256,7 +243,7 @@
             "requires": "{advDamage(395)} and |Area-Triton Avenue| and |Area-Haunted Cave| and |Area-Dark Cave| and (|Area-Firecat Alley| or |Area-Cyclops Lane|)",
             "xp": 5,
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/PennyDreadful_002_35.mp3",
-            "sort-key": "008 Penny: Penny For Your Thoughts (Dark Cave)"
+            "sort-key": "007 Penny: Penny For Your Thoughts (Dark Cave)"
         },
         {
             "name": "Lucky: A River Runs Through It (Fishing 1)",
@@ -267,7 +254,7 @@
             "region": "PostOneStreet",
             "xp": 125,
             "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/LuckyHookline_FIS_23.mp3",
-            "sort-key": "009 Lucky: A River Runs Through It (Fishing 1)"
+            "sort-key": "008 Lucky: A River Runs Through It (Fishing 1)"
         },
         {
             "name": "Lucky: Fishful Thinking (Fishing 2)",
@@ -281,7 +268,20 @@
             "xp": 0,
             "_comment": "Set as 0 xp due to its extreme length to avoid being in-logic for level-related checks. Actual XP gain is 375.",
             "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/LuckyHookline_FIS_34.mp3",
-            "sort-key": "010 Lucky: Fishful Thinking (Fishing 2)"
+            "sort-key": "009 Lucky: Fishful Thinking (Fishing 2)"
+        },
+        {
+            "name": "Abby: City Tour",
+            "category": [
+                "102 The Commons",
+                "Quest"
+            ],
+            "region": "PostOneStreet",
+            "module": "#GolemCourt#",
+            "requires": "|Area-Golem Court| and |Area-Shopping District|",
+            "xp": 20,
+            "log_msg": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/AbbyKDoodle_001_20.mp3",
+            "sort-key": "010 Abby: City Tour"
         },
         {
             "name": "Merle: Colossal Trouble",
@@ -749,32 +749,6 @@
             "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/Narrator_EDN_14.mp3"
         },
         {
-            "name": "Annie: Say Cheese! (Photomancy 1)",
-            "category": [
-                "110 Golem Court",
-                "Quest"
-            ],
-            "region": "PostOneStreet",
-            "module": "#GolemCourt#",
-            "requires": "{wizReach(Golem Court)}",
-            "xp": 30,
-            "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/ANV/AnnieShutterbug_ANV_15.mp3",
-            "sort-key": "001 Annie: Say Cheese! (Photomancy 1)"
-        },
-        {
-            "name": "Annie: Ready, Aim, Shoot! (Photomancy 2)",
-            "category": [
-                "110 Golem Court",
-                "Quest"
-            ],
-            "region": "PostOneStreet",
-            "module": "#GolemCourt#",
-            "requires": "{wizReach(Golem Court)}",
-            "xp": 35,
-            "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/ANV/AnnieShutterbug_ANV_25.mp3",
-            "sort-key": "002 Annie: Ready, Aim, Shoot! (Photomancy 2)"
-        },
-        {
             "name": "Regina: Science Fair (Construct)",
             "category": [
                 "110 Golem Court",
@@ -784,7 +758,7 @@
             "requires": "{advDamage(95)}",
             "xp": 20,
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/ReginaFlametalon_QST_16.mp3",
-            "sort-key": "003 Regina: Science Fair (Construct)"
+            "sort-key": "001 Regina: Science Fair (Construct)"
         },
         {
             "name": "Regina: Second Gear (Clockwork)",
@@ -797,7 +771,7 @@
             "xp": 45,
             "_comment": "Require a rank 2 spell for beginners, as getting this far in Golem Tower is annoying otherwise.",
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/ReginaFlametalon_QST_20.mp3",
-            "sort-key": "004 Regina: Second Gear (Clockwork)"
+            "sort-key": "002 Regina: Second Gear (Clockwork)"
         },
         {
             "name": "Regina: The Final Piece (Iron Golem)",
@@ -810,7 +784,33 @@
             "xp": 100,
             "_comment": "Require level 7 and a rank 2 spell to avoid the frustration of having to do this early with very poor equipment.",
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/ReginaFlametalon_QST_25.mp3",
-            "sort-key": "005 Regina: The Final Piece (Iron Golem)"
+            "sort-key": "003 Regina: The Final Piece (Iron Golem)"
+        },
+        {
+            "name": "Annie: Say Cheese! (Photomancy 1)",
+            "category": [
+                "110 Golem Court",
+                "Quest"
+            ],
+            "region": "PostOneStreet",
+            "module": "#GolemCourt#",
+            "requires": "{wizReach(Golem Court)}",
+            "xp": 30,
+            "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/ANV/AnnieShutterbug_ANV_15.mp3",
+            "sort-key": "004 Annie: Say Cheese! (Photomancy 1)"
+        },
+        {
+            "name": "Annie: Ready, Aim, Shoot! (Photomancy 2)",
+            "category": [
+                "110 Golem Court",
+                "Quest"
+            ],
+            "region": "PostOneStreet",
+            "module": "#GolemCourt#",
+            "requires": "{wizReach(Golem Court)}",
+            "xp": 35,
+            "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/ANV/AnnieShutterbug_ANV_25.mp3",
+            "sort-key": "005 Annie: Ready, Aim, Shoot! (Photomancy 2)"
         },
         {
             "name": "Milo: A Wizard's Best Friend",
@@ -865,6 +865,7 @@
                 "Quest"
             ],
             "region": "EarlyOldeTown",
+            "requires": "{hasLevel(5)}",
             "xp": 30,
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/EudoraTangletree_QST_07.mp3",
             "sort-key": "002 Eudora: Wizards in the Mist (Mist Wood)"
@@ -876,7 +877,7 @@
                 "Quest"
             ],
             "region": "EarlyOldeTown",
-            "requires": "|Vendor-Recipes/Reagents| and (|Area-Ravenwood| or |Teleport-Home|)",
+            "requires": "{hasLevel(5)} and |Vendor-Recipes/Reagents| and (|Area-Ravenwood| or |Teleport-Home|)",
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/EudoraTangletree_QST_14.mp3",
             "sort-key": "003 Eudora: The Razor's Edge (Craft Daggers)"
         },
@@ -888,7 +889,7 @@
             ],
             "region": "EarlyOldeTown",
             "module": "#GolemCourt#",
-            "requires": "|Area-The Commons| and {wizReach(Golem Court)}",
+            "requires": "{hasLevel(5)} and |Area-The Commons| and {wizReach(Golem Court)}",
             "xp": 25,
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/ReginaFlametalon_QST_27.mp3",
             "sort-key": "004 Guildenstern: Walkabout"
