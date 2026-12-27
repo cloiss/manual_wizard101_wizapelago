@@ -384,7 +384,7 @@
         },
         "module_poststreets": {
             "description": [
-                "Includes everything made available after all three streets are completed, adding about 1-3 items and 5-8 locations. Side systems unlocked after completing a single street (City Tour, Fishing, Photomancy) are always included and are not controlled by this module."
+                "Includes everything made available after all three streets are completed, adding about 1-3 items and 5-8 locations. Side systems unlocked after completing a single street (City Tour, Fishing, Photomancy) are included regardless of this module, except for the first-boss goals (Akilles, HarvestLord, Alicane) where they are excluded."
             ],
             "type": "Choice",
             "values": {

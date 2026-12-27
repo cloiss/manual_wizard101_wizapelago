@@ -126,7 +126,8 @@
     },
     "PostOneStreet":{
         "requires": "|Event-CompletedCyclops| or |Event-CompletedTriton| or |Event-CompletedFirecat|",
-        "_comment": "Side systems (city tour, fishing, photomancy) unlocked after completing one street. Deliberately not tied to the PostStreets module, so these stay available in shorter goals (e.g. Melweena) once any street is completed."
+        "module": "$Alicane$ and $HarvestLord$ and $Akilles$",
+        "_comment": "Side systems (city tour, fishing, photomancy) unlocked after completing one street. Deliberately not tied to the PostStreets module, so these stay available in shorter goals (e.g. Melweena, Roberto) once any street is completed; excluded entirely for first-boss goals (Akilles, HarvestLord, Alicane), where the game ends at the first boss."
     },
     "ApprenticeTower":{
         "requires": "|Area-Ravenwood| and |Building-Apprentice Tower| and {hasLevel(7)} and |@SpellCard-Rank 2|"

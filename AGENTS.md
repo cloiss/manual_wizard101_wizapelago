@@ -277,7 +277,12 @@ this repo:
   the Foulgaze region is the precedent). Whether an `Event-Completed…` exists for
   a goal depends on `$Goal$` stripping of its `copy_location` source (e.g. the
   Firecat event exists under Melweena because Alicane's location isn't
-  `$Melweena$`-stripped).
+  `$Melweena$`-stripped). `$Goal$` tokens are equality-only ("chosen goal is
+  not X"), not ordering comparisons, despite the `goal_values` numbering.
+  PostOneStreet itself carries `$Alicane$ and $HarvestLord$ and $Akilles$`, so
+  first-boss (short) goals exclude the side systems entirely — even if another
+  enabled street could complete its event — while Roberto/Melweena/Foulgaze/
+  Nightshade keep them.
 - **Sort-key contiguity**: numbering runs per contiguous `category[0]` block in
   array order (manual/book entries are `000 …` and don't reset the counter), so
   keep reordering moves within a category block or numbering restarts.
