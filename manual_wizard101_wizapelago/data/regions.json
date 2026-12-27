@@ -10,8 +10,8 @@
         "_comment": "Access to Unicorn Way guarantees the Level 5 requirement for doing certain quests in Olde Town and Golem Court early and using Majid teleport. Do the Combat Tutorial for extra XP."
     },
     "EarlyOldeTown":{
-        "requires": "|Area-Olde Town| and (|Teleport-Friendly| or (|Area-Shopping District| and (|Teleport-Majid| or {wizReach(PostUW)}))) and {hasLevel(5)}",
-        "_comment": "Friendly teleport to the Bazaar or teleport to Majid to access early. These quests become available at Level 5."
+        "requires": "|Area-Olde Town| and (|Teleport-Friendly| or (|Area-Shopping District| and ((|Teleport-Majid| and {hasLevel(5)}) or {wizReach(PostUW)})))",
+        "_comment": "Friendly teleport to the Bazaar or teleport to Majid to access early. Level 5 is required for the Walkabout and crafting quests in Olde Town, and for Majid access; it is not required to enter Olde Town itself."
     },
     "Commons": {
         "requires": "|Area-The Commons|",
@@ -126,8 +126,8 @@
     },
     "PostOneStreet":{
         "requires": "|Event-CompletedCyclops| or |Event-CompletedTriton| or |Event-CompletedFirecat|",
-        "module": "#PostStreets#",
-        "_comment": "Side systems (city tour, fishing, photomancy) unlocked after completing one street"
+        "module": "$Alicane$ and $HarvestLord$ and $Akilles$",
+        "_comment": "Side systems (city tour, fishing, photomancy) unlocked after completing one street. Deliberately not tied to the PostStreets module, so these stay available in shorter goals (e.g. Melweena, Roberto) once any street is completed; excluded entirely for first-boss goals (Akilles, HarvestLord, Alicane), where the game ends at the first boss."
     },
     "ApprenticeTower":{
         "requires": "|Area-Ravenwood| and |Building-Apprentice Tower| and {hasLevel(7)} and |@SpellCard-Rank 2|"

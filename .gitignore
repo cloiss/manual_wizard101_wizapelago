@@ -3,3 +3,4 @@
 poptracker
 scripts/*.wad
 scripts/types.json
+__pycache__
