@@ -2,6 +2,24 @@ import json
 import os
 from pathlib import Path
 
+def manual_type_rank(location):
+    # Manual locations sort by this letter after the 000 prefix, instead of
+    # alphabetically by name: Reagents, WoodenChests, SilverChests,
+    # HousingItems, then Books. Anything else (Smiths, Apprentice Tower, ...)
+    # sorts after those, alphabetically by name within the group.
+    categories = location.get("category", [])
+    if "Reagents" in categories:
+        return "A"
+    if "WoodenChests" in categories:
+        return "B"
+    if "SilverChests" in categories:
+        return "C"
+    if "HousingItems" in categories:
+        return "D"
+    if "Books" in categories or "BooksBoss" in categories or location["name"].startswith(("Book:", "Boris:")):
+        return "E"
+    return "F"
+
 def update_json(file_name: str):
     # Path to locations.json relative to the script location
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -29,8 +47,9 @@ def update_json(file_name: str):
     counter = "001"
     for location in content.get("data", []):
         if ("log_msg" not in location or location["name"][0:5] == "Book:") and file_name == "locations.json" :
-            # Prefixing with 000 to sort all manual locations (and books) above quests which are automarked
-            location["sort-key"] = "000 " + location["name"]
+            # Prefixing with 000 to sort all manual locations (and books) above quests which are automarked.
+            # The letter then orders manual types (see manual_type_rank) instead of plain alphabetical by name.
+            location["sort-key"] = f"000 {manual_type_rank(location)} {location['name']}"
             updated_count += 1
         else:
             current_category = location["category"][0]

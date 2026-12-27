@@ -431,7 +431,7 @@
             "region": "EarlyStreets",
             "requires": "{wizReach(PostUW)} and |Area-Ravenwood| and |Area-Shopping District| and |Area-Olde Town|",
             "_comment": "Must be PostUW to get the quest which guarantees access to all areas. Requires String is set dynamically in rule to handle modules",
-            "sort-key": "000 Zeke: Find the Smiths (X/10 Smiths)"
+            "sort-key": "000 F Zeke: Find the Smiths (X/10 Smiths)"
         },
         {
             "name": "Smith: Unicorn Way",
@@ -440,7 +440,7 @@
                 "Smiths"
             ],
             "region": "PostUW-Ravenwood",
-            "sort-key": "000 Smith: Unicorn Way"
+            "sort-key": "000 F Smith: Unicorn Way"
         },
         {
             "name": "Smith: The Commons",
@@ -449,7 +449,7 @@
                 "Smiths"
             ],
             "region": "PostUW-Ravenwood",
-            "sort-key": "000 Smith: The Commons"
+            "sort-key": "000 F Smith: The Commons"
         },
         {
             "name": "Smith: Ravenwood",
@@ -458,7 +458,7 @@
                 "Smiths"
             ],
             "region": "PostUW-Ravenwood",
-            "sort-key": "000 Smith: Ravenwood"
+            "sort-key": "000 F Smith: Ravenwood"
         },
         {
             "name": "Smith: Shopping District",
@@ -468,7 +468,7 @@
             ],
             "region": "PostUW-Ravenwood",
             "requires": "|Area-Shopping District|",
-            "sort-key": "000 Smith: Shopping District"
+            "sort-key": "000 F Smith: Shopping District"
         },
         {
             "name": "Smith: Olde Town",
@@ -477,7 +477,7 @@
                 "Smiths"
             ],
             "region": "Muldoon",
-            "sort-key": "000 Smith: Olde Town"
+            "sort-key": "000 F Smith: Olde Town"
         },
         {
             "name": "Smith: Golem Court",
@@ -488,7 +488,7 @@
             "region": "PostUW-Ravenwood",
             "requires": "|Area-Golem Court|",
             "module": "#GolemCourt#",
-            "sort-key": "000 Smith: Golem Court"
+            "sort-key": "000 F Smith: Golem Court"
         },
         {
             "name": "Smith: Cyclops Lane",
@@ -499,7 +499,7 @@
             "region": "EarlyStreets-Cyclops",
             "requires": "{wizReach(PostUW)}",
             "module": "#Cyclops#",
-            "sort-key": "000 Smith: Cyclops Lane"
+            "sort-key": "000 F Smith: Cyclops Lane"
         },
         {
             "name": "Smith: Triton Avenue",
@@ -510,7 +510,7 @@
             "region": "EarlyStreets-Triton",
             "requires": "{wizReach(PostUW)}",
             "module": "#Triton#",
-            "sort-key": "000 Smith: Triton Avenue"
+            "sort-key": "000 F Smith: Triton Avenue"
         },
         {
             "name": "Smith: Firecat Alley",
@@ -521,7 +521,7 @@
             "region": "EarlyStreets-Firecat",
             "requires": "{wizReach(PostUW)}",
             "module": "#Firecat#",
-            "sort-key": "000 Smith: Firecat Alley"
+            "sort-key": "000 F Smith: Firecat Alley"
         },
         {
             "name": "Boris: The Lore You Know (X/7 Books)",
@@ -531,7 +531,7 @@
             "region": "EarlyStreets",
             "requires": "(|Building-Nightshade| and |Area-Haunted Cave|) or |Building-Blackhope|",
             "_comment": "Need either Blackhope or Nightshade. Requires String is set dynamically in rule to handle modules",
-            "sort-key": "000 Boris: The Lore You Know (X/7 Books)"
+            "sort-key": "000 E Boris: The Lore You Know (X/7 Books)"
         },
         {
             "name": "Book: The History of Life Magic (Blackhope)",
@@ -541,7 +541,7 @@
             ],
             "region": "UnicornWay",
             "requires": "|Building-Blackhope| and {advDamage(115)}",
-            "sort-key": "000 Book: The History of Life Magic (Blackhope)",
+            "sort-key": "000 E Book: The History of Life Magic (Blackhope)",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/BookVoice_002_14.mp3"
         },
         {
@@ -553,7 +553,7 @@
             "region": "Foulgaze",
             "requires": "|Building-Foulgaze|",
             "module": "#PostStreets#",
-            "sort-key": "000 Book: The History of Balance Magic (Foulgaze)",
+            "sort-key": "000 E Book: The History of Balance Magic (Foulgaze)",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/BookVoice_002_28.mp3"
         },
         {
@@ -565,7 +565,7 @@
             "region": "Cyclops-DarkCave",
             "requires": "|Building-Akilles| and {advDamage(285)}",
             "module": "#Cyclops:2#",
-            "sort-key": "000 Book: The History of Myth Magic (Akilles)",
+            "sort-key": "000 E Book: The History of Myth Magic (Akilles)",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/BookVoice_002_19.mp3"
         },
         {
@@ -577,7 +577,7 @@
             "region": "Triton",
             "requires": "|Building-Harvest Lord|",
             "module": "#Triton:2#",
-            "sort-key": "000 Book: The History of Storm Magic (Harvest Lord)",
+            "sort-key": "000 E Book: The History of Storm Magic (Harvest Lord)",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/BookVoice_002_10.mp3"
         },
         {
@@ -588,7 +588,7 @@
             ],
             "region": "Firecat-Bastilla",
             "requires": "|Building-Alicane|",
-            "sort-key": "000 Book: The History of Fire Magic (Alicane)",
+            "sort-key": "000 E Book: The History of Fire Magic (Alicane)",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/BookVoice_002_01.mp3"
         },
         {
@@ -600,7 +600,7 @@
             "region": "PostStreets",
             "requires": "|Building-Foulgaze| and |Area-Haunted Cave| and |Building-Nightshade|",
             "module": "$Foulgaze$",
-            "sort-key": "000 Book: The History of Death Magic (Nightshade)",
+            "sort-key": "000 E Book: The History of Death Magic (Nightshade)",
             "log_msg": "|Sound_Dialogue_002|WorldData|Sound/Dialogue/BookVoice_002_23.mp3"
         },
         {
@@ -610,7 +610,7 @@
                 "Books"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Book: Life is Spirit",
+            "sort-key": "000 E Book: Life is Spirit",
             "log_msg": "|_Shared|WorldData|Sound/Dialogue/Narrator_NAR_526.mp3"
         },
         {
@@ -620,7 +620,7 @@
                 "Books"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Book: Monstromnibus"
+            "sort-key": "000 E Book: Monstromnibus"
         },
         {
             "name": "Book: Myth is Imagination",
@@ -629,7 +629,7 @@
                 "Books"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Book: Myth is Imagination",
+            "sort-key": "000 E Book: Myth is Imagination",
             "log_msg": "|_Shared|WorldData|Sound/Dialogue/Narrator_NAR_530.mp3"
         },
         {
@@ -639,7 +639,7 @@
                 "Books"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Book: History of the Fire School",
+            "sort-key": "000 E Book: History of the Fire School",
             "log_msg": "|_Shared|WorldData|Sound/Dialogue/Narrator_NAR_514.mp3"
         },
         {
@@ -649,7 +649,7 @@
                 "Books"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Book: History of the Ice School",
+            "sort-key": "000 E Book: History of the Ice School",
             "log_msg": "|_Shared|WorldData|Sound/Dialogue/Narrator_NAR_520.mp3"
         },
         {
@@ -659,7 +659,7 @@
                 "Books"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Book: History of the School of Storm",
+            "sort-key": "000 E Book: History of the School of Storm",
             "log_msg": "|_Shared|WorldData|Sound/Dialogue/Narrator_NAR_534.mp3"
         },
         {
@@ -669,7 +669,7 @@
                 "Books"
             ],
             "region": "Commons",
-            "sort-key": "000 Book: Tome of Fishing",
+            "sort-key": "000 E Book: Tome of Fishing",
             "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/LuckyHookline_FIS_05.mp3"
         },
         {
@@ -679,7 +679,7 @@
                 "Books"
             ],
             "region": "Commons",
-            "sort-key": "000 Book: History of the Universe (Library)",
+            "sort-key": "000 E Book: History of the Universe (Library)",
             "log_msg": "|_Shared|WorldData|Sound/Dialogue/Narrator_NAR_504.mp3"
         },
         {
@@ -689,7 +689,7 @@
                 "Books"
             ],
             "region": "GolemCourt",
-            "sort-key": "000 Book: Photomancy Tome"
+            "sort-key": "000 E Book: Photomancy Tome"
         },
         {
             "name": "Book: Hatchmaking Tome",
@@ -698,7 +698,7 @@
                 "Books"
             ],
             "region": "PetPavilion",
-            "sort-key": "000 Book: Hatchmaking Tome"
+            "sort-key": "000 E Book: Hatchmaking Tome"
         },
         {
             "name": "Book: Hatchery Scroll (Hatchery)",
@@ -707,7 +707,7 @@
                 "Books"
             ],
             "region": "PetPavilion",
-            "sort-key": "000 Book: Hatchery Scroll (Hatchery)",
+            "sort-key": "000 E Book: Hatchery Scroll (Hatchery)",
             "log_msg": "|Sound_Dialogue|WorldData|Sound/Dialogue/DoctorPurreau_QST_03.mp3"
         },
         {
@@ -717,7 +717,7 @@
                 "Books"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Book: Archmastery Tome (Diego)"
+            "sort-key": "000 E Book: Archmastery Tome (Diego)"
         },
         {
             "name": "Book: Deckathalon Tome (Arena)",
@@ -726,7 +726,7 @@
                 "Books"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Book: Deckathalon Tome (Arena)"
+            "sort-key": "000 E Book: Deckathalon Tome (Arena)"
         },
         {
             "name": "Book: Rate My Stitch Tome (Leaderboard)",
@@ -735,7 +735,7 @@
                 "Books"
             ],
             "region": "ShoppingDistrict",
-            "sort-key": "000 Book: Rate My Stitch Tome (Leaderboard)",
+            "sort-key": "000 E Book: Rate My Stitch Tome (Leaderboard)",
             "log_msg": "|Music|WorldData|Misc/RateMyStitch/RateMyStitch_Runway.ogg"
         },
         {
@@ -745,7 +745,7 @@
                 "Books"
             ],
             "region": "ShoppingDistrict",
-            "sort-key": "000 Book: Tome of Socketing (Jewel Shop)",
+            "sort-key": "000 E Book: Tome of Socketing (Jewel Shop)",
             "log_msg": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/Narrator_EDN_14.mp3"
         },
         {
@@ -1543,7 +1543,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Mist Wood (Anywhere)"
+            "sort-key": "000 A Reagent: Mist Wood (Anywhere)"
         },
         {
             "name": "Reagent: Cat Tail (Anywhere)",
@@ -1552,7 +1552,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Cat Tail (Anywhere)"
+            "sort-key": "000 A Reagent: Cat Tail (Anywhere)"
         },
         {
             "name": "Reagent: Deep Mushroom (Anywhere)",
@@ -1561,7 +1561,7 @@
                 "Reagents"
             ],
             "region": "Commons",
-            "sort-key": "000 Reagent: Deep Mushroom (Anywhere)"
+            "sort-key": "000 A Reagent: Deep Mushroom (Anywhere)"
         },
         {
             "name": "Reagent: Flax (Anywhere)",
@@ -1570,7 +1570,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Flax (Anywhere)"
+            "sort-key": "000 A Reagent: Flax (Anywhere)"
         },
         {
             "name": "Reagent: Ore (Anywhere)",
@@ -1581,7 +1581,7 @@
             "region": "EarlyStreets",
             "module": "#Cyclops# or #Firecat:2# or #Triton:2#",
             "requires": "(|Area-Haunted Cave| and |Area-Triton Avenue|) or (|Area-Dark Cave| and |Area-Cyclops Lane|) or |Area-Firecat Alley|",
-            "sort-key": "000 Reagent: Ore (Anywhere)"
+            "sort-key": "000 A Reagent: Ore (Anywhere)"
         },
         {
             "name": "Reagent: Rare Reagent (Anywhere)",
@@ -1590,7 +1590,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Rare Reagent (Anywhere)"
+            "sort-key": "000 A Reagent: Rare Reagent (Anywhere)"
         },
         {
             "name": "Reagent: Cat Tail (Unicorn Way)",
@@ -1599,7 +1599,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Cat Tail (Unicorn Way)"
+            "sort-key": "000 A Reagent: Cat Tail (Unicorn Way)"
         },
         {
             "name": "Reagent: Flax (Unicorn Way)",
@@ -1608,7 +1608,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Flax (Unicorn Way)"
+            "sort-key": "000 A Reagent: Flax (Unicorn Way)"
         },
         {
             "name": "Reagent: Mist Wood (Unicorn Way)",
@@ -1617,7 +1617,7 @@
                 "Reagents"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Reagent: Mist Wood (Unicorn Way)"
+            "sort-key": "000 A Reagent: Mist Wood (Unicorn Way)"
         },
         {
             "name": "Reagent: Cat Tail (Commons)",
@@ -1626,7 +1626,7 @@
                 "Reagents"
             ],
             "region": "Commons",
-            "sort-key": "000 Reagent: Cat Tail (Commons)"
+            "sort-key": "000 A Reagent: Cat Tail (Commons)"
         },
         {
             "name": "Reagent: Deep Mushroom (Commons)",
@@ -1635,7 +1635,7 @@
                 "Reagents"
             ],
             "region": "Commons",
-            "sort-key": "000 Reagent: Deep Mushroom (Commons)"
+            "sort-key": "000 A Reagent: Deep Mushroom (Commons)"
         },
         {
             "name": "Reagent: Flax (Commons)",
@@ -1644,7 +1644,7 @@
                 "Reagents"
             ],
             "region": "Commons",
-            "sort-key": "000 Reagent: Flax (Commons)"
+            "sort-key": "000 A Reagent: Flax (Commons)"
         },
         {
             "name": "Reagent: Cat Tail (Ravenwood)",
@@ -1653,7 +1653,7 @@
                 "Reagents"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Reagent: Cat Tail (Ravenwood)"
+            "sort-key": "000 A Reagent: Cat Tail (Ravenwood)"
         },
         {
             "name": "Reagent: Flax (Ravenwood)",
@@ -1662,7 +1662,7 @@
                 "Reagents"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Reagent: Flax (Ravenwood)"
+            "sort-key": "000 A Reagent: Flax (Ravenwood)"
         },
         {
             "name": "Reagent: Mist Wood (Ravenwood)",
@@ -1671,7 +1671,7 @@
                 "Reagents"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Reagent: Mist Wood (Ravenwood)"
+            "sort-key": "000 A Reagent: Mist Wood (Ravenwood)"
         },
         {
             "name": "Reagent: Deep Mushroom (Shopping District)",
@@ -1680,7 +1680,7 @@
                 "Reagents"
             ],
             "region": "ShoppingDistrict",
-            "sort-key": "000 Reagent: Deep Mushroom (Shopping District)"
+            "sort-key": "000 A Reagent: Deep Mushroom (Shopping District)"
         },
         {
             "name": "Reagent: Flax (Shopping District)",
@@ -1689,7 +1689,7 @@
                 "Reagents"
             ],
             "region": "ShoppingDistrict",
-            "sort-key": "000 Reagent: Flax (Shopping District)"
+            "sort-key": "000 A Reagent: Flax (Shopping District)"
         },
         {
             "name": "Reagent: Mist Wood (Shopping District)",
@@ -1698,7 +1698,7 @@
                 "Reagents"
             ],
             "region": "ShoppingDistrict",
-            "sort-key": "000 Reagent: Mist Wood (Shopping District)"
+            "sort-key": "000 A Reagent: Mist Wood (Shopping District)"
         },
         {
             "name": "Reagent: Cat Tail (Olde Town)",
@@ -1708,7 +1708,7 @@
             ],
             "region": "EarlyOldeTown",
             "requires": "|Area-Olde Town|",
-            "sort-key": "000 Reagent: Cat Tail (Olde Town)"
+            "sort-key": "000 A Reagent: Cat Tail (Olde Town)"
         },
         {
             "name": "Reagent: Mist Wood (Olde Town)",
@@ -1718,7 +1718,7 @@
             ],
             "region": "EarlyOldeTown",
             "requires": "|Area-Olde Town|",
-            "sort-key": "000 Reagent: Mist Wood (Olde Town)"
+            "sort-key": "000 A Reagent: Mist Wood (Olde Town)"
         },
         {
             "name": "Reagent: Flax (Olde Town)",
@@ -1728,7 +1728,7 @@
             ],
             "region": "EarlyOldeTown",
             "requires": "|Area-Olde Town|",
-            "sort-key": "000 Reagent: Flax (Olde Town)"
+            "sort-key": "000 A Reagent: Flax (Olde Town)"
         },
         {
             "name": "Reagent: Cat Tail (Cyclops Lane)",
@@ -1737,7 +1737,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Cyclops",
-            "sort-key": "000 Reagent: Cat Tail (Cyclops Lane)"
+            "sort-key": "000 A Reagent: Cat Tail (Cyclops Lane)"
         },
         {
             "name": "Reagent: Deep Mushroom (Cyclops Lane)",
@@ -1746,7 +1746,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Cyclops",
-            "sort-key": "000 Reagent: Deep Mushroom (Cyclops Lane)"
+            "sort-key": "000 A Reagent: Deep Mushroom (Cyclops Lane)"
         },
         {
             "name": "Reagent: Mist Wood (Cyclops Lane)",
@@ -1755,7 +1755,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Cyclops",
-            "sort-key": "000 Reagent: Mist Wood (Cyclops Lane)"
+            "sort-key": "000 A Reagent: Mist Wood (Cyclops Lane)"
         },
         {
             "name": "Reagent: Flax (Cyclops Lane)",
@@ -1764,7 +1764,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Cyclops",
-            "sort-key": "000 Reagent: Flax (Cyclops Lane)"
+            "sort-key": "000 A Reagent: Flax (Cyclops Lane)"
         },
         {
             "name": "Reagent: Mist Wood (Triton Avenue)",
@@ -1773,7 +1773,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Triton",
-            "sort-key": "000 Reagent: Mist Wood (Triton Avenue)"
+            "sort-key": "000 A Reagent: Mist Wood (Triton Avenue)"
         },
         {
             "name": "Reagent: Flax (Triton Avenue)",
@@ -1782,7 +1782,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Triton",
-            "sort-key": "000 Reagent: Flax (Triton Avenue)"
+            "sort-key": "000 A Reagent: Flax (Triton Avenue)"
         },
         {
             "name": "Reagent: Cat Tail (Triton Avenue)",
@@ -1791,7 +1791,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Triton",
-            "sort-key": "000 Reagent: Cat Tail (Triton Avenue)"
+            "sort-key": "000 A Reagent: Cat Tail (Triton Avenue)"
         },
         {
             "name": "Reagent: Flax (Haunted Cave)",
@@ -1800,7 +1800,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-HauntedCave",
-            "sort-key": "000 Reagent: Flax (Haunted Cave)"
+            "sort-key": "000 A Reagent: Flax (Haunted Cave)"
         },
         {
             "name": "Reagent: Ore (Haunted Cave)",
@@ -1809,7 +1809,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-HauntedCave",
-            "sort-key": "000 Reagent: Ore (Haunted Cave)"
+            "sort-key": "000 A Reagent: Ore (Haunted Cave)"
         },
         {
             "name": "Reagent: Mist Wood (Firecat Alley)",
@@ -1818,7 +1818,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Firecat",
-            "sort-key": "000 Reagent: Mist Wood (Firecat Alley)"
+            "sort-key": "000 A Reagent: Mist Wood (Firecat Alley)"
         },
         {
             "name": "Reagent: Flax (Firecat Alley)",
@@ -1827,7 +1827,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Firecat",
-            "sort-key": "000 Reagent: Flax (Firecat Alley)"
+            "sort-key": "000 A Reagent: Flax (Firecat Alley)"
         },
         {
             "name": "Reagent: Ore (Firecat Alley)",
@@ -1836,7 +1836,7 @@
                 "Reagents"
             ],
             "region": "EarlyStreets-Firecat",
-            "sort-key": "000 Reagent: Ore (Firecat Alley)"
+            "sort-key": "000 A Reagent: Ore (Firecat Alley)"
         },
         {
             "name": "Reagent: Flax (Dark Cave)",
@@ -1847,7 +1847,7 @@
             "region": "EarlyStreets",
             "module": "#Cyclops# or #Firecat:2#",
             "requires": "|Area-Dark Cave| and (|Area-Cyclops Lane| or |Area-Firecat Alley|)",
-            "sort-key": "000 Reagent: Flax (Dark Cave)"
+            "sort-key": "000 A Reagent: Flax (Dark Cave)"
         },
         {
             "name": "Reagent: Ore (Dark Cave)",
@@ -1858,7 +1858,7 @@
             "region": "EarlyStreets",
             "module": "#Cyclops# or #Firecat:2#",
             "requires": "|Area-Dark Cave| and (|Area-Cyclops Lane| or |Area-Firecat Alley|)",
-            "sort-key": "000 Reagent: Ore (Dark Cave)"
+            "sort-key": "000 A Reagent: Ore (Dark Cave)"
         },
         {
             "name": "Hallow: Tricks and Treats (Commons Pumpkins)",
@@ -1892,7 +1892,7 @@
             ],
             "region": "ApprenticeTower",
             "requires": "{advDamage(300)}",
-            "sort-key": "000 Apprentice Tower - First Floor"
+            "sort-key": "000 F Apprentice Tower - First Floor"
         },
         {
             "name": "Apprentice Tower - Second Floor",
@@ -1902,7 +1902,7 @@
             ],
             "region": "ApprenticeTower",
             "requires": "{advDamage(300)} and |Teleport-Dungeon|",
-            "sort-key": "000 Apprentice Tower - Second Floor"
+            "sort-key": "000 F Apprentice Tower - Second Floor"
         },
         {
             "name": "Apprentice Tower - Third Floor",
@@ -1912,7 +1912,7 @@
             ],
             "region": "ApprenticeTower",
             "requires": "{advDamage(300)} and |Teleport-Dungeon|",
-            "sort-key": "000 Apprentice Tower - Third Floor"
+            "sort-key": "000 F Apprentice Tower - Third Floor"
         },
         {
             "name": "Apprentice Tower - Final Floor",
@@ -1922,7 +1922,7 @@
             ],
             "region": "ApprenticeTower",
             "requires": "{advDamage(650)} and |Teleport-Dungeon|",
-            "sort-key": "000 Apprentice Tower - Final Floor"
+            "sort-key": "000 F Apprentice Tower - Final Floor"
         },
         {
             "name": "Hallow: Straw Man (UW Jack)",
@@ -2145,7 +2145,7 @@
                 "HousingItems"
             ],
             "region": "Ravenwood",
-            "sort-key": "000 Housing Item: Lynx Gazer (Myth School)"
+            "sort-key": "000 D Housing Item: Lynx Gazer (Myth School)"
         },
         {
             "name": "Housing Item: Tiny Arched Door (SD Pet Shop)",
@@ -2154,7 +2154,7 @@
                 "HousingItems"
             ],
             "region": "ShoppingDistrict",
-            "sort-key": "000 Housing Item: Tiny Arched Door (SD Pet Shop)"
+            "sort-key": "000 D Housing Item: Tiny Arched Door (SD Pet Shop)"
         },
         {
             "name": "Housing Item: Pen and Ink (Falmea's House)",
@@ -2163,7 +2163,7 @@
                 "HousingItems"
             ],
             "region": "EarlyStreets-Firecat",
-            "sort-key": "000 Housing Item: Pen and Ink (Falmea's House)"
+            "sort-key": "000 D Housing Item: Pen and Ink (Falmea's House)"
         },
         {
             "name": "Housing Item: Open Book (Harvest Lord)",
@@ -2174,7 +2174,7 @@
             "region": "Triton",
             "module": "#Triton:2#",
             "requires": "|Building-Harvest Lord|",
-            "sort-key": "000 Housing Item: Open Book (Harvest Lord)"
+            "sort-key": "000 D Housing Item: Open Book (Harvest Lord)"
         },
         {
             "name": "Housing Item: Brain Jar (Nightshade)",
@@ -2185,7 +2185,7 @@
             "module": "$Foulgaze$",
             "region": "PostStreets",
             "requires": "|Building-Foulgaze| and |Area-Haunted Cave| and |Building-Nightshade|",
-            "sort-key": "000 Housing Item: Brain Jar (Nightshade)"
+            "sort-key": "000 D Housing Item: Brain Jar (Nightshade)"
         },
         {
             "name": "Wooden Chest: Anywhere",
@@ -2194,7 +2194,7 @@
                 "WoodenChests"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Wooden Chest: Anywhere"
+            "sort-key": "000 B Wooden Chest: Anywhere"
         },
         {
             "name": "Wooden Chest: Unicorn Way",
@@ -2203,7 +2203,7 @@
                 "WoodenChests"
             ],
             "region": "UnicornWay",
-            "sort-key": "000 Wooden Chest: Unicorn Way"
+            "sort-key": "000 B Wooden Chest: Unicorn Way"
         },
         {
             "name": "Wooden Chest: Triton Avenue",
@@ -2212,7 +2212,7 @@
                 "WoodenChests"
             ],
             "region": "EarlyStreets-Triton",
-            "sort-key": "000 Wooden Chest: Triton Avenue"
+            "sort-key": "000 B Wooden Chest: Triton Avenue"
         },
         {
             "name": "Wooden Chest: Firecat Alley",
@@ -2221,7 +2221,7 @@
                 "WoodenChests"
             ],
             "region": "EarlyStreets-Firecat",
-            "sort-key": "000 Wooden Chest: Firecat Alley"
+            "sort-key": "000 B Wooden Chest: Firecat Alley"
         },
         {
             "name": "Wooden Chest: Cyclops Lane",
@@ -2230,7 +2230,7 @@
                 "WoodenChests"
             ],
             "region": "EarlyStreets-Cyclops",
-            "sort-key": "000 Wooden Chest: Cyclops Lane"
+            "sort-key": "000 B Wooden Chest: Cyclops Lane"
         },
         {
             "name": "Wooden Chest: Haunted Cave",
@@ -2239,7 +2239,7 @@
                 "WoodenChests"
             ],
             "region": "EarlyStreets-HauntedCave",
-            "sort-key": "000 Wooden Chest: Haunted Cave"
+            "sort-key": "000 B Wooden Chest: Haunted Cave"
         },
         {
             "name": "Wooden Chest: Dark Cave",
@@ -2250,7 +2250,7 @@
             "region": "EarlyStreets",
             "module": "#Cyclops# or #Firecat:2#",
             "requires": "|Area-Dark Cave| and (|Area-Cyclops Lane| or |Area-Firecat Alley|)",
-            "sort-key": "000 Wooden Chest: Dark Cave"
+            "sort-key": "000 B Wooden Chest: Dark Cave"
         },
         {
             "name": "Silver Chest: Anywhere",
@@ -2261,7 +2261,7 @@
             "region": "EarlyStreets",
             "requires": "|Area-Triton Avenue| or |Area-Cyclops Lane| or |Area-Firecat Alley|",
             "module": "#Triton# or #Cyclops# or #Firecat#",
-            "sort-key": "000 Silver Chest: Anywhere"
+            "sort-key": "000 C Silver Chest: Anywhere"
         },
         {
             "name": "Silver Chest: Triton Avenue",
@@ -2270,7 +2270,7 @@
                 "SilverChests"
             ],
             "region": "EarlyStreets-Triton",
-            "sort-key": "000 Silver Chest: Triton Avenue"
+            "sort-key": "000 C Silver Chest: Triton Avenue"
         },
         {
             "name": "Silver Chest: Firecat Alley",
@@ -2279,7 +2279,7 @@
                 "SilverChests"
             ],
             "region": "EarlyStreets-Firecat",
-            "sort-key": "000 Silver Chest: Firecat Alley"
+            "sort-key": "000 C Silver Chest: Firecat Alley"
         },
         {
             "name": "Silver Chest: Cyclops Lane",
@@ -2288,7 +2288,7 @@
                 "SilverChests"
             ],
             "region": "EarlyStreets-Cyclops",
-            "sort-key": "000 Silver Chest: Cyclops Lane"
+            "sort-key": "000 C Silver Chest: Cyclops Lane"
         },
         {
             "name": "Harold: The Carpe Diem Society",
